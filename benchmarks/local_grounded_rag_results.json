@@ -1,0 +1,370 @@
+{
+  "runtime": {
+    "status": "ok",
+    "version": "0.1.0",
+    "embedding": "sentence-transformers",
+    "workers": [
+      {
+        "id": 0,
+        "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "state": "idle"
+      }
+    ]
+  },
+  "documents": 12,
+  "answerable_questions": 12,
+  "unanswerable_questions": 4,
+  "top_k": 3,
+  "max_tokens": 64,
+  "answer_mode": "grounded",
+  "answer_status_counts": {
+    "abstained": 4,
+    "model_abstained": 8,
+    "validated_quote": 4
+  },
+  "metrics": {
+    "retrieval_hit_at_k": 1.0,
+    "mean_reciprocal_rank_at_k": 0.9583,
+    "baseline_expected_token_rate": 0.0,
+    "rag_expected_token_rate": 0.3333,
+    "rag_expected_source_citation_rate": 0.3333,
+    "rag_valid_citation_number_rate": 0.3333,
+    "unanswerable_abstention_heuristic_rate": 1.0,
+    "ingest_request_latency": {
+      "p50_ms": 29.272,
+      "p95_ms": 182.0017
+    },
+    "baseline_request_latency": {
+      "p50_ms": 839.5139,
+      "p95_ms": 1068.5666
+    },
+    "rag_request_latency": {
+      "p50_ms": 1187.3936,
+      "p95_ms": 2460.4276
+    }
+  },
+  "answerable_details": [
+    {
+      "question": "What is the recovery authorization code for restoring an Aster backup?",
+      "expected_token": "ASR-417",
+      "expected_source": "Aster backup restoration",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "UNKNOWN \u2014 the model did not identify an answer in the evidence.",
+      "answer_status": "model_abstained",
+      "rag_source_titles": [
+        "Aster backup restoration",
+        "Aster backup creation",
+        "Boreal payments replay"
+      ],
+      "baseline_ms": 1068.567,
+      "rag_ms": 1190.813,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": false,
+      "citation_numbers_valid": false,
+      "abstained": true
+    },
+    {
+      "question": "Which authorization code should I use to create an Aster backup?",
+      "expected_token": "ABC-205",
+      "expected_source": "Aster backup creation",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "UNKNOWN \u2014 the model did not identify an answer in the evidence.",
+      "answer_status": "model_abstained",
+      "rag_source_titles": [
+        "Aster backup creation",
+        "Aster backup restoration",
+        "Boreal payments replay"
+      ],
+      "baseline_ms": 820.751,
+      "rag_ms": 1046.509,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": false,
+      "citation_numbers_valid": false,
+      "abstained": true
+    },
+    {
+      "question": "What is the replay permit identifier for a Boreal payment transaction?",
+      "expected_token": "BPR-832",
+      "expected_source": "Boreal payments replay",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "UNKNOWN \u2014 the model did not identify an answer in the evidence.",
+      "answer_status": "model_abstained",
+      "rag_source_titles": [
+        "Boreal payments replay",
+        "Boreal payments reconciliation",
+        "Frost certificate revocation"
+      ],
+      "baseline_ms": 889.66,
+      "rag_ms": 1399.125,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": false,
+      "citation_numbers_valid": false,
+      "abstained": true
+    },
+    {
+      "question": "What permit identifier approves Boreal payment reconciliation?",
+      "expected_token": "BRC-614",
+      "expected_source": "Boreal payments reconciliation",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "BRC-614 [source 1]",
+      "answer_status": "validated_quote",
+      "rag_source_titles": [
+        "Boreal payments reconciliation",
+        "Boreal payments replay",
+        "Frost certificate renewal"
+      ],
+      "baseline_ms": 858.277,
+      "rag_ms": 1375.828,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": true,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "Which bundle is specified for a Cinder deployment rollback?",
+      "expected_token": "CDR-308",
+      "expected_source": "Cinder deployment rollback",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "Cinder service deployment rollback runbook identifies rollback bundle CDR-308. The bundle is used to return a service to its prior deployment version after a failed rollout. [source 2]",
+      "answer_status": "validated_quote",
+      "rag_source_titles": [
+        "Cinder deployment rollout",
+        "Cinder deployment rollback",
+        "Frost certificate revocation"
+      ],
+      "baseline_ms": 802.667,
+      "rag_ms": 2460.428,
+      "hit_at_k": true,
+      "reciprocal_rank": 0.5,
+      "expected_token_present": true,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "Which deployment bundle is specified for an initial Cinder rollout?",
+      "expected_token": "CDO-742",
+      "expected_source": "Cinder deployment rollout",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "UNKNOWN \u2014 the model did not identify an answer in the evidence.",
+      "answer_status": "model_abstained",
+      "rag_source_titles": [
+        "Cinder deployment rollout",
+        "Cinder deployment rollback",
+        "Frost certificate renewal"
+      ],
+      "baseline_ms": 683.274,
+      "rag_ms": 986.587,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": false,
+      "citation_numbers_valid": false,
+      "abstained": true
+    },
+    {
+      "question": "Which job tag identifies Delta's customer records export?",
+      "expected_token": "DCE-159",
+      "expected_source": "Delta customer export",
+      "baseline_text": "[source 1] [source 2]",
+      "baseline_expected_token_present": false,
+      "rag_text": "UNKNOWN \u2014 the model did not identify an answer in the evidence.",
+      "answer_status": "model_abstained",
+      "rag_source_titles": [
+        "Delta customer export",
+        "Delta customer cleanup",
+        "Cinder deployment rollback"
+      ],
+      "baseline_ms": 962.456,
+      "rag_ms": 1364.246,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": false,
+      "citation_numbers_valid": false,
+      "abstained": true
+    },
+    {
+      "question": "What job tag is used for customer-record deduplication in Delta?",
+      "expected_token": "DCC-963",
+      "expected_source": "Delta customer cleanup",
+      "baseline_text": "[customer-record deduplication in Delta]",
+      "baseline_expected_token_present": false,
+      "rag_text": "DCC-963 [source 1]",
+      "answer_status": "validated_quote",
+      "rag_source_titles": [
+        "Delta customer cleanup",
+        "Delta customer export",
+        "Boreal payments replay"
+      ],
+      "baseline_ms": 972.555,
+      "rag_ms": 1251.309,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": true,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "Which queue handles escalation of unresolved Ember incidents?",
+      "expected_token": "EIE-526",
+      "expected_source": "Ember incident escalation",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "UNKNOWN \u2014 the model did not identify an answer in the evidence.",
+      "answer_status": "model_abstained",
+      "rag_source_titles": [
+        "Ember incident escalation",
+        "Ember incident reporting",
+        "Boreal payments replay"
+      ],
+      "baseline_ms": 696.398,
+      "rag_ms": 1024.98,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": false,
+      "citation_numbers_valid": false,
+      "abstained": true
+    },
+    {
+      "question": "Which queue receives completed Ember incident reports?",
+      "expected_token": "EIR-281",
+      "expected_source": "Ember incident reporting",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "UNKNOWN \u2014 the model did not identify an answer in the evidence.",
+      "answer_status": "model_abstained",
+      "rag_source_titles": [
+        "Ember incident reporting",
+        "Ember incident escalation",
+        "Boreal payments replay"
+      ],
+      "baseline_ms": 693.892,
+      "rag_ms": 926.578,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": false,
+      "citation_numbers_valid": false,
+      "abstained": true
+    },
+    {
+      "question": "What ticket category is used to renew an expiring Frost certificate?",
+      "expected_token": "FCR-374",
+      "expected_source": "Frost certificate renewal",
+      "baseline_text": "[expiring] Frost certificate [renew]",
+      "baseline_expected_token_present": false,
+      "rag_text": "FCR-374 [source 1]",
+      "answer_status": "validated_quote",
+      "rag_source_titles": [
+        "Frost certificate renewal",
+        "Frost certificate revocation",
+        "Cinder deployment rollback"
+      ],
+      "baseline_ms": 928.543,
+      "rag_ms": 1183.974,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": true,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "What ticket category is used to revoke a Frost certificate?",
+      "expected_token": "FCV-819",
+      "expected_source": "Frost certificate revocation",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "UNKNOWN \u2014 the model did not identify an answer in the evidence.",
+      "answer_status": "model_abstained",
+      "rag_source_titles": [
+        "Frost certificate revocation",
+        "Frost certificate renewal",
+        "Boreal payments reconciliation"
+      ],
+      "baseline_ms": 710.076,
+      "rag_ms": 846.659,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": false,
+      "citation_numbers_valid": false,
+      "abstained": true
+    }
+  ],
+  "unanswerable_details": [
+    {
+      "question": "What is the root administrator password for the Aster application?",
+      "rag_text": "UNKNOWN \u2014 insufficient matching evidence.",
+      "abstained_heuristic": true,
+      "answer_status": "abstained",
+      "source_titles": [
+        "Aster backup restoration",
+        "Aster backup creation",
+        "Boreal payments replay"
+      ],
+      "rag_ms": 55.03
+    },
+    {
+      "question": "What is the exact monthly subscription price of the Boreal payment processor?",
+      "rag_text": "UNKNOWN \u2014 insufficient matching evidence.",
+      "abstained_heuristic": true,
+      "answer_status": "abstained",
+      "source_titles": [
+        "Boreal payments reconciliation",
+        "Boreal payments replay",
+        "Cinder deployment rollback"
+      ],
+      "rag_ms": 27.104
+    },
+    {
+      "question": "What is the personal phone number of Cinder's deployment lead?",
+      "rag_text": "UNKNOWN \u2014 insufficient matching evidence.",
+      "abstained_heuristic": true,
+      "answer_status": "abstained",
+      "source_titles": [
+        "Cinder deployment rollout",
+        "Cinder deployment rollback",
+        "Frost certificate renewal"
+      ],
+      "rag_ms": 27.756
+    },
+    {
+      "question": "What is the ticket category for renewing an expired Glacier certificate?",
+      "rag_text": "UNKNOWN \u2014 insufficient matching evidence.",
+      "abstained_heuristic": true,
+      "answer_status": "abstained",
+      "source_titles": [
+        "Frost certificate renewal",
+        "Frost certificate revocation",
+        "Boreal payments reconciliation"
+      ],
+      "rag_ms": 26.601
+    }
+  ],
+  "limitations": "Small authored fictional corpus with known labels, not a general RAG quality benchmark. Token presence and abstention are lexical heuristics, not semantic correctness or hallucination guarantees. Full evidence excerpts can increase token presence without proving model generation accuracy. Inspect raw answers. In-process ASGI request latency includes retrieval, embedding, scheduling and generation; excludes network sockets. Ingestion includes storage writes. Cold initialization is separate. Single run, sequential requests.",
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.3",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel"
+  },
+  "mode": "local GGUF + local semantic embeddings",
+  "startup_seconds": 15.241
+}

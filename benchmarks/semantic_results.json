@@ -1,0 +1,151 @@
+{
+  "workload": {
+    "source": "Installed Python standard-library docstrings",
+    "corpus_sha256": "7a5aa7d4f25d8c68559af45bcd249b3713fde48050a3746238d7801ad0963942",
+    "vectors": 2000,
+    "dimensions": 384,
+    "queries": 100,
+    "k": 10,
+    "seed": 42,
+    "query_type": "disjoint held-out docstrings"
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.3",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel"
+  },
+  "embedding": {
+    "model_load_seconds": 0.403,
+    "doc_embedding_seconds": 47.099,
+    "query_embedding_seconds": 2.518,
+    "max_seq_length": 256,
+    "batch_size": 8,
+    "cpu_threads": 4,
+    "model_requested": "all-MiniLM-L6-v2"
+  },
+  "indexes": [
+    {
+      "strategy": "nearest",
+      "m": 16,
+      "ef_construction": 100,
+      "build_seconds": 0.653,
+      "results": [
+        {
+          "algorithm": "exact",
+          "ef": null,
+          "recall_at_k": 1.0,
+          "p50_ms": 0.4401,
+          "p95_ms": 0.5162,
+          "qps": 2225.0
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 32,
+          "recall_at_k": 0.995,
+          "p50_ms": 0.1608,
+          "p95_ms": 0.1992,
+          "qps": 6367.0
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 64,
+          "recall_at_k": 0.998,
+          "p50_ms": 0.2799,
+          "p95_ms": 0.4295,
+          "qps": 3265.9
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 128,
+          "recall_at_k": 1.0,
+          "p50_ms": 0.357,
+          "p95_ms": 0.4135,
+          "qps": 2755.4
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 256,
+          "recall_at_k": 1.0,
+          "p50_ms": 0.564,
+          "p95_ms": 0.7415,
+          "qps": 1675.6
+        }
+      ]
+    },
+    {
+      "strategy": "diversity",
+      "m": 16,
+      "ef_construction": 100,
+      "build_seconds": 1.023,
+      "results": [
+        {
+          "algorithm": "exact",
+          "ef": null,
+          "recall_at_k": 1.0,
+          "p50_ms": 0.4496,
+          "p95_ms": 0.494,
+          "qps": 2163.1
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 32,
+          "recall_at_k": 0.996,
+          "p50_ms": 0.1853,
+          "p95_ms": 0.2186,
+          "qps": 5502.2
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 64,
+          "recall_at_k": 0.999,
+          "p50_ms": 0.277,
+          "p95_ms": 0.3318,
+          "qps": 3599.1
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 128,
+          "recall_at_k": 1.0,
+          "p50_ms": 0.4445,
+          "p95_ms": 0.6597,
+          "qps": 2094.2
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 256,
+          "recall_at_k": 1.0,
+          "p50_ms": 0.5935,
+          "p95_ms": 0.652,
+          "qps": 1676.3
+        }
+      ]
+    }
+  ],
+  "exact_examples": [
+    {
+      "query": "trace.py:1:<module>",
+      "top_3": [
+        "trace.py:394:__init__",
+        "modulefinder.py:496:report",
+        "optparse.py:1578:print_usage"
+      ]
+    },
+    {
+      "query": "gzip.py:147:GzipFile",
+      "top_3": [
+        "gzip.py:83:_PaddedFile",
+        "gzip.py:1:<module>",
+        "zipfile/__init__.py:1302:ZipFile"
+      ]
+    },
+    {
+      "query": "pathlib/_local.py:472:PureWindowsPath",
+      "top_3": [
+        "pathlib/_local.py:462:PurePosixPath",
+        "pathlib/_local.py:851:WindowsPath",
+        "pathlib/_abc.py:55:ParserBase"
+      ]
+    }
+  ],
+  "limitations": "Actual text embeddings from the selected offline encoder, but a small technical corpus with automatically held-out text, not a human-labeled RAG evaluation. Recall@k means exact-neighbor overlap, including possible tie effects. Native build excludes embedding generation; query times exclude encoding and include ctypes. Single run, single calling thread, no HTTP/WAL latency. Repeat with --reverse and additional seeds before making performance claims."
+}

@@ -1,0 +1,74 @@
+{
+  "runtime": [
+    {
+      "id": 0,
+      "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "state": "idle"
+    }
+  ],
+  "requests": 8,
+  "concurrency": 1,
+  "completed": 8,
+  "errors": 0,
+  "elapsed_seconds": 13.148,
+  "completed_requests_per_second": 0.61,
+  "latency": {
+    "p50_ms": 1608.601,
+    "p95_ms": 2234.453
+  },
+  "first_chunk": {
+    "p50_ms": 28.998,
+    "p95_ms": 146.472
+  },
+  "note": "Text chunks are not necessarily tokens; demo runtime is not an LLM. No model speed claim.",
+  "raw": [
+    {
+      "status": "completed",
+      "latency_ms": 1820.1876999810338,
+      "first_chunk_ms": 146.47229999536648,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 1287.0590999955311,
+      "first_chunk_ms": 29.9906000145711,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 1282.0792000275105,
+      "first_chunk_ms": 22.250400041230023,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 1306.2853000010364,
+      "first_chunk_ms": 19.014100020285696,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 1397.0147999934852,
+      "first_chunk_ms": 20.41070000268519,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 2234.453000011854,
+      "first_chunk_ms": 28.00550003303215,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 1871.9978999579325,
+      "first_chunk_ms": 30.862699961289763,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 1941.7437999509275,
+      "first_chunk_ms": 34.34949996881187,
+      "chunks": 64
+    }
+  ]
+}

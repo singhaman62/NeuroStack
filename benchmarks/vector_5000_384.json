@@ -1,0 +1,60 @@
+{
+  "workload": {
+    "vectors": 5000,
+    "dimensions": 384,
+    "queries": 100,
+    "k": 10,
+    "seed": 42,
+    "distribution": "independent Gaussian float32",
+    "build_seconds": 11.84
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.3",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "machine": "AMD64"
+  },
+  "results": [
+    {
+      "algorithm": "exact",
+      "ef": null,
+      "recall_at_k": 1.0,
+      "p50_ms": 3.1806,
+      "p95_ms": 3.536,
+      "qps": 312.9
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 16,
+      "recall_at_k": 0.254,
+      "p50_ms": 0.6249,
+      "p95_ms": 0.7911,
+      "qps": 1596.8
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 64,
+      "recall_at_k": 0.573,
+      "p50_ms": 1.5669,
+      "p95_ms": 1.8766,
+      "qps": 639.0
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 128,
+      "recall_at_k": 0.789,
+      "p50_ms": 2.5048,
+      "p95_ms": 3.0987,
+      "qps": 394.8
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 256,
+      "recall_at_k": 0.949,
+      "p50_ms": 3.7936,
+      "p95_ms": 4.3254,
+      "qps": 276.2
+    }
+  ],
+  "limitations": "Single process, single thread; synthetic vectors; ctypes overhead included. One run, no claim of production performance."
+}

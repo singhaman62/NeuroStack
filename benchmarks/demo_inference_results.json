@@ -1,0 +1,151 @@
+{
+  "runtime": [
+    {
+      "id": 0,
+      "name": "extractive-demo (not an LLM)",
+      "state": "idle"
+    },
+    {
+      "id": 1,
+      "name": "extractive-demo (not an LLM)",
+      "state": "idle"
+    }
+  ],
+  "requests": 20,
+  "concurrency": 4,
+  "completed": 20,
+  "errors": 0,
+  "elapsed_seconds": 0.135,
+  "completed_requests_per_second": 148.48,
+  "latency": {
+    "p50_ms": 17.662,
+    "p95_ms": 40.043
+  },
+  "first_chunk": {
+    "p50_ms": 6.661,
+    "p95_ms": 25.665
+  },
+  "note": "Text chunks are not necessarily tokens; demo runtime is not an LLM. No model speed claim.",
+  "raw": [
+    {
+      "status": "completed",
+      "latency_ms": 34.965800999998464,
+      "first_chunk_ms": 12.38999600002444,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 36.052672999971946,
+      "first_chunk_ms": 15.73737900002925,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 36.72948400003406,
+      "first_chunk_ms": 15.486552000083975,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 35.31795099991086,
+      "first_chunk_ms": 14.589516999990337,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 40.04322800005866,
+      "first_chunk_ms": 24.647770999990826,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 42.28623999995307,
+      "first_chunk_ms": 26.905199999987417,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 39.82871100004104,
+      "first_chunk_ms": 25.664949999963937,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 39.715324999974655,
+      "first_chunk_ms": 25.392278000026636,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 17.644497999981468,
+      "first_chunk_ms": 4.749280000055478,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 16.58798599999045,
+      "first_chunk_ms": 6.048137999982828,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 15.352835000044252,
+      "first_chunk_ms": 5.258636999997179,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 19.625067999982093,
+      "first_chunk_ms": 5.544140999973024,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 16.225417999976344,
+      "first_chunk_ms": 4.389822000007371,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 16.599302000031457,
+      "first_chunk_ms": 6.280364999952326,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 16.367278000075203,
+      "first_chunk_ms": 5.893146000062188,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 15.231970999934674,
+      "first_chunk_ms": 3.895303999911448,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 17.680209999980434,
+      "first_chunk_ms": 7.6926750000438915,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 17.522399999961635,
+      "first_chunk_ms": 6.9515209999053695,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 16.865543999983856,
+      "first_chunk_ms": 6.369617000018479,
+      "chunks": 16
+    },
+    {
+      "status": "completed",
+      "latency_ms": 14.199787999928049,
+      "first_chunk_ms": 4.6968569999989995,
+      "chunks": 16
+    }
+  ]
+}

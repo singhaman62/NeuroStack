@@ -1,0 +1,98 @@
+{
+  "runtime": [
+    {
+      "id": 0,
+      "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "state": "idle"
+    }
+  ],
+  "requests": 12,
+  "concurrency": 4,
+  "completed": 12,
+  "errors": 0,
+  "elapsed_seconds": 19.751,
+  "completed_requests_per_second": 0.61,
+  "latency": {
+    "p50_ms": 6471.662,
+    "p95_ms": 6789.086
+  },
+  "first_chunk": {
+    "p50_ms": 4756.779,
+    "p95_ms": 5103.01
+  },
+  "note": "Text chunks are not necessarily tokens; demo runtime is not an LLM. No model speed claim.",
+  "raw": [
+    {
+      "status": "completed",
+      "latency_ms": 2066.2558000185527,
+      "first_chunk_ms": 312.09010002203286,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 3523.182099976111,
+      "first_chunk_ms": 1987.3221999732777,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 6456.06629998656,
+      "first_chunk_ms": 4938.360800035298,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 5023.1920999940485,
+      "first_chunk_ms": 3440.5816000071354,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 5968.89649995137,
+      "first_chunk_ms": 4316.202599962708,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 6264.016000030097,
+      "first_chunk_ms": 4423.344500013627,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 6487.258599954657,
+      "first_chunk_ms": 4679.181899991818,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 6763.311500020791,
+      "first_chunk_ms": 4971.1177999852225,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 6789.085900003556,
+      "first_chunk_ms": 5103.009700018447,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 6746.401600015815,
+      "first_chunk_ms": 4965.960100002121,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 6625.374600000214,
+      "first_chunk_ms": 4936.029900040012,
+      "chunks": 64
+    },
+    {
+      "status": "completed",
+      "latency_ms": 6525.455099996179,
+      "first_chunk_ms": 4834.375999984331,
+      "chunks": 64
+    }
+  ]
+}

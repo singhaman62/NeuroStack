@@ -1,0 +1,76 @@
+{
+  "workload": {
+    "vectors": 10000,
+    "dimensions": 384,
+    "queries": 100,
+    "k": 10,
+    "seed": 42,
+    "distribution": "independent Gaussian float32",
+    "build_seconds": 58.177
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.3",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "machine": "AMD64"
+  },
+  "results": [
+    {
+      "algorithm": "exact",
+      "ef": null,
+      "recall_at_k": 1.0,
+      "p50_ms": 3.3011,
+      "p95_ms": 3.9926,
+      "qps": 296.5
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 16,
+      "recall_at_k": 0.292,
+      "p50_ms": 0.5696,
+      "p95_ms": 0.7533,
+      "qps": 1710.0
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 64,
+      "recall_at_k": 0.644,
+      "p50_ms": 1.5932,
+      "p95_ms": 2.039,
+      "qps": 620.1
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 128,
+      "recall_at_k": 0.85,
+      "p50_ms": 2.9287,
+      "p95_ms": 4.0137,
+      "qps": 344.5
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 256,
+      "recall_at_k": 0.966,
+      "p50_ms": 4.3805,
+      "p95_ms": 4.9114,
+      "qps": 233.5
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 512,
+      "recall_at_k": 0.994,
+      "p50_ms": 4.362,
+      "p95_ms": 7.1843,
+      "qps": 203.2
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 1024,
+      "recall_at_k": 1.0,
+      "p50_ms": 5.3785,
+      "p95_ms": 12.0892,
+      "qps": 134.5
+    }
+  ],
+  "limitations": "Single process, single thread; synthetic vectors; ctypes overhead included. One run, no claim of production performance."
+}

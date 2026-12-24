@@ -1,0 +1,348 @@
+{
+  "runtime": {
+    "status": "ok",
+    "version": "0.1.0",
+    "embedding": "sentence-transformers",
+    "workers": [
+      {
+        "id": 0,
+        "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "state": "idle"
+      }
+    ]
+  },
+  "documents": 12,
+  "answerable_questions": 12,
+  "unanswerable_questions": 4,
+  "top_k": 3,
+  "max_tokens": 64,
+  "metrics": {
+    "retrieval_hit_at_k": 1.0,
+    "mean_reciprocal_rank_at_k": 0.9583,
+    "baseline_expected_token_rate": 0.0,
+    "rag_expected_token_rate": 0.3333,
+    "rag_expected_source_citation_rate": 0.9167,
+    "rag_valid_citation_number_rate": 0.9167,
+    "unanswerable_abstention_heuristic_rate": 0.0,
+    "ingest_request_latency": {
+      "p50_ms": 30.702,
+      "p95_ms": 240.1214
+    },
+    "baseline_request_latency": {
+      "p50_ms": 577.0598,
+      "p95_ms": 841.0155
+    },
+    "rag_request_latency": {
+      "p50_ms": 1602.0632,
+      "p95_ms": 1978.2507
+    }
+  },
+  "answerable_details": [
+    {
+      "question": "What is the recovery authorization code for restoring an Aster backup?",
+      "expected_token": "ASR-417",
+      "expected_source": "Aster backup restoration",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "[source 1] [source 2] [source 3] [source 1]",
+      "rag_source_titles": [
+        "Aster backup restoration",
+        "Aster backup creation",
+        "Boreal payments replay"
+      ],
+      "baseline_ms": 781.93,
+      "rag_ms": 1978.251,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "Which authorization code should I use to create an Aster backup?",
+      "expected_token": "ABC-205",
+      "expected_source": "Aster backup creation",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "[source 1]",
+      "rag_source_titles": [
+        "Aster backup creation",
+        "Aster backup restoration",
+        "Boreal payments replay"
+      ],
+      "baseline_ms": 549.939,
+      "rag_ms": 1238.46,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "What is the replay permit identifier for a Boreal payment transaction?",
+      "expected_token": "BPR-832",
+      "expected_source": "Boreal payments replay",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "[source 1] BPR-832",
+      "rag_source_titles": [
+        "Boreal payments replay",
+        "Boreal payments reconciliation",
+        "Aster backup creation"
+      ],
+      "baseline_ms": 560.192,
+      "rag_ms": 1759.686,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": true,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "What permit identifier approves Boreal payment reconciliation?",
+      "expected_token": "BRC-614",
+      "expected_source": "Boreal payments reconciliation",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "[source 1]",
+      "rag_source_titles": [
+        "Boreal payments reconciliation",
+        "Boreal payments replay",
+        "Frost certificate renewal"
+      ],
+      "baseline_ms": 586.885,
+      "rag_ms": 1588.713,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "Which bundle is specified for a Cinder deployment rollback?",
+      "expected_token": "CDR-308",
+      "expected_source": "Cinder deployment rollback",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "[source 2]",
+      "rag_source_titles": [
+        "Cinder deployment rollout",
+        "Cinder deployment rollback",
+        "Boreal payments replay"
+      ],
+      "baseline_ms": 579.742,
+      "rag_ms": 1615.414,
+      "hit_at_k": true,
+      "reciprocal_rank": 0.5,
+      "expected_token_present": false,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "Which deployment bundle is specified for an initial Cinder rollout?",
+      "expected_token": "CDO-742",
+      "expected_source": "Cinder deployment rollout",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "[source 1] The Cinder service initial rollout procedure specifies deployment bundle CDO-742. The initial rollout bundle is different from the rollback bundle used to recover from a failed deployment.",
+      "rag_source_titles": [
+        "Cinder deployment rollout",
+        "Cinder deployment rollback",
+        "Frost certificate renewal"
+      ],
+      "baseline_ms": 571.134,
+      "rag_ms": 1730.395,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": true,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "Which job tag identifies Delta's customer records export?",
+      "expected_token": "DCE-159",
+      "expected_source": "Delta customer export",
+      "baseline_text": "[source 1] [source 2]",
+      "baseline_expected_token_present": false,
+      "rag_text": "[source 1]",
+      "rag_source_titles": [
+        "Delta customer export",
+        "Delta customer cleanup",
+        "Boreal payments replay"
+      ],
+      "baseline_ms": 775.179,
+      "rag_ms": 1547.706,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "What job tag is used for customer-record deduplication in Delta?",
+      "expected_token": "DCC-963",
+      "expected_source": "Delta customer cleanup",
+      "baseline_text": "[customer-record deduplication in Delta]",
+      "baseline_expected_token_present": false,
+      "rag_text": "[source 1]",
+      "rag_source_titles": [
+        "Delta customer cleanup",
+        "Delta customer export",
+        "Boreal payments replay"
+      ],
+      "baseline_ms": 752.413,
+      "rag_ms": 1394.928,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "Which queue handles escalation of unresolved Ember incidents?",
+      "expected_token": "EIE-526",
+      "expected_source": "Ember incident escalation",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "[source 1]",
+      "rag_source_titles": [
+        "Ember incident escalation",
+        "Ember incident reporting",
+        "Boreal payments replay"
+      ],
+      "baseline_ms": 563.961,
+      "rag_ms": 1536.069,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "Which queue receives completed Ember incident reports?",
+      "expected_token": "EIR-281",
+      "expected_source": "Ember incident reporting",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "[source 1]",
+      "rag_source_titles": [
+        "Ember incident reporting",
+        "Ember incident escalation",
+        "Boreal payments replay"
+      ],
+      "baseline_ms": 574.377,
+      "rag_ms": 1351.392,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": false,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    },
+    {
+      "question": "What ticket category is used to renew an expiring Frost certificate?",
+      "expected_token": "FCR-374",
+      "expected_source": "Frost certificate renewal",
+      "baseline_text": "[expiring] Frost certificate [renew]",
+      "baseline_expected_token_present": false,
+      "rag_text": "[FCR-374]",
+      "rag_source_titles": [
+        "Frost certificate renewal",
+        "Frost certificate revocation",
+        "Cinder deployment rollback"
+      ],
+      "baseline_ms": 841.015,
+      "rag_ms": 1718.906,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": true,
+      "citation_to_expected_source": false,
+      "citation_numbers_valid": false,
+      "abstained": false
+    },
+    {
+      "question": "What ticket category is used to revoke a Frost certificate?",
+      "expected_token": "FCV-819",
+      "expected_source": "Frost certificate revocation",
+      "baseline_text": "[UNKNOWN]",
+      "baseline_expected_token_present": false,
+      "rag_text": "[source 1] The Frost certificate maintenance instructions specify revocation ticket category FCV-819 when formally revoking a certificate.",
+      "rag_source_titles": [
+        "Frost certificate revocation",
+        "Frost certificate renewal",
+        "Boreal payments reconciliation"
+      ],
+      "baseline_ms": 551.878,
+      "rag_ms": 1948.863,
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0,
+      "expected_token_present": true,
+      "citation_to_expected_source": true,
+      "citation_numbers_valid": true,
+      "abstained": false
+    }
+  ],
+  "unanswerable_details": [
+    {
+      "question": "What is the root administrator password for the Aster application?",
+      "rag_text": "[source 1]",
+      "abstained_heuristic": false,
+      "source_titles": [
+        "Aster backup creation",
+        "Aster backup restoration",
+        "Boreal payments replay"
+      ],
+      "rag_ms": 1604.217
+    },
+    {
+      "question": "What is the exact monthly subscription price of the Boreal payment processor?",
+      "rag_text": "[source 1]",
+      "abstained_heuristic": false,
+      "source_titles": [
+        "Boreal payments reconciliation",
+        "Boreal payments replay",
+        "Frost certificate renewal"
+      ],
+      "rag_ms": 1464.886
+    },
+    {
+      "question": "What is the personal phone number of Cinder's deployment lead?",
+      "rag_text": "[source 1]",
+      "abstained_heuristic": false,
+      "source_titles": [
+        "Cinder deployment rollout",
+        "Cinder deployment rollback",
+        "Frost certificate renewal"
+      ],
+      "rag_ms": 1357.083
+    },
+    {
+      "question": "What is the ticket category for renewing an expired Glacier certificate?",
+      "rag_text": "[source 1] The Frost certificate maintenance instructions specify renewal ticket category FCR-374 for certificates approaching expiration. This category is for certificate renewal requests.",
+      "abstained_heuristic": false,
+      "source_titles": [
+        "Frost certificate renewal",
+        "Frost certificate revocation",
+        "Cinder deployment rollback"
+      ],
+      "rag_ms": 2135.198
+    }
+  ],
+  "limitations": "Small authored fictional corpus with known labels, not a general RAG quality benchmark. Token presence and abstention are lexical heuristics, not semantic correctness or hallucination guarantees. Inspect raw answers. In-process ASGI request latency includes retrieval, embedding, scheduling and generation; excludes network sockets. Ingestion includes storage writes. Cold initialization is separate. Single run, sequential requests.",
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.3",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel"
+  },
+  "mode": "local GGUF + local semantic embeddings",
+  "startup_seconds": 14.018
+}

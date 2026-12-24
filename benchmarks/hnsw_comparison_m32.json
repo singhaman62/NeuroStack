@@ -1,0 +1,115 @@
+{
+  "workload": {
+    "vectors": 10000,
+    "dimensions": 384,
+    "queries": 100,
+    "k": 10,
+    "seed": 42,
+    "distribution": "independent Gaussian float32"
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.3",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "machine": "AMD64"
+  },
+  "indexes": [
+    {
+      "strategy": "nearest",
+      "m": 32,
+      "ef_construction": 200,
+      "build_seconds": 39.439,
+      "results": [
+        {
+          "algorithm": "exact",
+          "ef": null,
+          "recall_at_k": 1.0,
+          "p50_ms": 2.6354,
+          "p95_ms": 3.1265,
+          "qps": 368.6
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 64,
+          "recall_at_k": 0.644,
+          "p50_ms": 1.1596,
+          "p95_ms": 1.453,
+          "qps": 835.0
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 128,
+          "recall_at_k": 0.85,
+          "p50_ms": 1.9308,
+          "p95_ms": 2.7534,
+          "qps": 484.2
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 256,
+          "recall_at_k": 0.966,
+          "p50_ms": 3.3031,
+          "p95_ms": 4.9428,
+          "qps": 282.6
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 512,
+          "recall_at_k": 0.994,
+          "p50_ms": 4.2865,
+          "p95_ms": 5.6994,
+          "qps": 223.3
+        }
+      ]
+    },
+    {
+      "strategy": "diversity",
+      "m": 32,
+      "ef_construction": 200,
+      "build_seconds": 51.171,
+      "results": [
+        {
+          "algorithm": "exact",
+          "ef": null,
+          "recall_at_k": 1.0,
+          "p50_ms": 2.6124,
+          "p95_ms": 2.9721,
+          "qps": 373.1
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 64,
+          "recall_at_k": 0.651,
+          "p50_ms": 1.1994,
+          "p95_ms": 1.521,
+          "qps": 809.5
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 128,
+          "recall_at_k": 0.843,
+          "p50_ms": 2.0363,
+          "p95_ms": 2.6762,
+          "qps": 461.5
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 256,
+          "recall_at_k": 0.961,
+          "p50_ms": 3.1164,
+          "p95_ms": 3.7698,
+          "qps": 310.2
+        },
+        {
+          "algorithm": "hnsw",
+          "ef": 512,
+          "recall_at_k": 0.994,
+          "p50_ms": 4.326,
+          "p95_ms": 5.7582,
+          "qps": 224.0
+        }
+      ]
+    }
+  ],
+  "limitations": "Single run, single process, single calling thread; synthetic vectors. Build includes Python vector generation, ctypes, and native insertion. Search includes ctypes, excludes warm-up and HTTP/persistence overhead. Nearest runs first; timings may reflect cache, OS and thermal differences. Repeat runs before making comparative speed claims."
+}

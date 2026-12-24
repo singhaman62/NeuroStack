@@ -1,0 +1,3 @@
+# Optional local Transformers model microbatch runtime
+torch>=2.2
+transformers>=4.40

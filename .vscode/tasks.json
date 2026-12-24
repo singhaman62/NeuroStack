@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label":"NeuroStack: Build native + tests","type":"shell","command":"${command:python.interpreterPath}","args":["build_native.py","--test"],"problemMatcher":["$gcc"],"group":{"kind":"build","isDefault":true}},
+    {"label":"NeuroStack: Python tests","type":"shell","command":"${command:python.interpreterPath}","args":["-m","unittest","discover","-s","tests","-v"],"dependsOn":"NeuroStack: Build native + tests","group":"test","problemMatcher":[]},
+    {"label":"NeuroStack: Benchmark","type":"shell","command":"${command:python.interpreterPath}","args":["-m","benchmarks.vector_benchmark","--out","benchmarks/vector_results.json"],"problemMatcher":[]}
+  ]
+}

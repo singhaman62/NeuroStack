@@ -1,0 +1,13 @@
+{
+  "records": 1000,
+  "dimension": 384,
+  "checkpoint_seq": 960,
+  "valid_records_recovered": 1000,
+  "commit_p50_ms": 3.8,
+  "commit_p95_ms": 5.463,
+  "commit_throughput_per_second": 161.3,
+  "recovery_ms_including_index_rebuild": 845.091,
+  "wal_bytes": 7654888,
+  "checkpoint_bytes": 7325974,
+  "note": "Single run on temporary data. Includes native HNSW insert, WAL sync and periodic checkpoint latency; not a comparison against the old snapshot-only implementation."
+}

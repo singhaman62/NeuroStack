@@ -1,0 +1,62 @@
+{
+  "workload": {
+    "vectors": 5000,
+    "dimensions": 64,
+    "queries": 100,
+    "k": 10,
+    "seed": 42,
+    "distribution": "independent Gaussian float32",
+    "build_seconds": 2.258
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "processor": "Intel Xeon Platinum 8573C (reported virtual CPU)",
+    "machine": "x86_64",
+    "visible_logical_cpus": 9,
+    "compiler": "g++ 14.2.0 -O3"
+  },
+  "results": [
+    {
+      "algorithm": "exact",
+      "ef": null,
+      "recall_at_k": 1.0,
+      "p50_ms": 0.4133,
+      "p95_ms": 0.6334,
+      "qps": 2204.3
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 16,
+      "recall_at_k": 0.601,
+      "p50_ms": 0.0922,
+      "p95_ms": 0.2108,
+      "qps": 8524.1
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 64,
+      "recall_at_k": 0.918,
+      "p50_ms": 0.2776,
+      "p95_ms": 0.5473,
+      "qps": 2917.8
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 128,
+      "recall_at_k": 0.985,
+      "p50_ms": 0.5239,
+      "p95_ms": 0.8426,
+      "qps": 1779.6
+    },
+    {
+      "algorithm": "hnsw",
+      "ef": 256,
+      "recall_at_k": 0.999,
+      "p50_ms": 0.836,
+      "p95_ms": 1.2934,
+      "qps": 1127.2
+    }
+  ],
+  "limitations": "Single process, single thread; synthetic vectors; ctypes overhead included. One run, no claim of production performance."
+}
